@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Institutions in Singapore</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f7fb;
+            color:#333;
+        }
+
+        header{
+            background:#003366;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#00509e;
+            padding:12px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .hero{
+            background:url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            height:350px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            background:rgba(0,0,0,0.6);
+            padding:20px;
+            border-radius:10px;
+            font-size:42px;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:30px;
+            color:#003366;
+        }
+
+        .institutions{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#00509e;
+            margin-bottom:10px;
+        }
+
+        .services{
+            background:#e8f1fb;
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        .services ul{
+            list-style:none;
+            margin-top:20px;
+        }
+
+        .services li{
+            margin:10px 0;
+            font-size:18px;
+        }
+
+        footer{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        @media(max-width:768px){
+            .hero h1{
+                font-size:28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Financial Institutions Singapore</h1>
+        <p>Your Trusted Financial Network</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Banks</a>
+        <a href="#">Insurance</a>
+        <a href="#">Investments</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Leading Financial Institutions in Singapore</h1>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Top Institutions</h2>
+
+        <div class="institutions">
+
+            <div class="card">
+                <h3>DBS Bank</h3>
+                <p>One of Asia’s leading banks providing personal banking, wealth management, and corporate finance solutions.</p>
+            </div>
+
+            <div class="card">
+                <h3>OCBC Bank</h3>
+                <p>Trusted financial institution offering savings, loans, insurance, and investment services.</p>
+            </div>
+
+            <div class="card">
+                <h3>UOB Bank</h3>
+                <p>Singapore-based multinational bank focused on innovative banking and digital finance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Great Eastern</h3>
+                <p>Leading insurance provider offering life insurance and financial planning services.</p>
+            </div>
+
+            <div class="card">
+                <h3>Standard Chartered</h3>
+                <p>Global banking institution with strong presence in trade finance and wealth management.</p>
+            </div>
+
+            <div class="card">
+                <h3>HSBC Singapore</h3>
+                <p>International financial services provider specializing in global banking and investments.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="services">
+        <h2>Financial Services Offered</h2>
+
+        <ul>
+            <li>✔ Personal Banking</li>
+            <li>✔ Business Loans</li>
+            <li>✔ Insurance Services</li>
+            <li>✔ Investment Planning</li>
+            <li>✔ Wealth Management</li>
+            <li>✔ Online Banking Solutions</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2026 Financial Institutions Singapore | Secure Banking Solutions</p>
+    </footer>
+
+</body>
+</html>
